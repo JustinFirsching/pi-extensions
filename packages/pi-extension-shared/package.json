@@ -1,0 +1,24 @@
+{
+  "name": "@justinfirsching/pi-extension-shared",
+  "version": "0.1.0",
+  "description": "Shared runtime helpers for Justin Firsching's Pi extensions.",
+  "type": "module",
+  "private": false,
+  "sideEffects": false,
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    "./list-browser": "./src/list-browser.ts",
+    "./prompt-ui": "./src/prompt-ui.ts",
+    "./session-events": "./src/session-events.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pi-extensions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A workspace of independently installable Pi extensions.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "pi": {
+    "extensions": []
+  }
+}
