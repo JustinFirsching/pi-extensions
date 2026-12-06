@@ -8,6 +8,8 @@
     "packages/*"
   ],
   "pi": {
-    "extensions": []
+    "extensions": [
+      "./packages/pi-stash/src/index.ts"
+    ]
   }
 }
