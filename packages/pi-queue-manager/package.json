@@ -1,0 +1,37 @@
+{
+  "name": "@justinfirsching/pi-queue-manager",
+  "version": "0.1.0",
+  "description": "Manage prompt and steering queues in Pi.",
+  "type": "module",
+  "private": false,
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi"
+  ],
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "dependencies": {
+    "@justinfirsching/pi-extension-shared": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JustinFirsching/pi-extensions",
+    "directory": "packages/pi-queue-manager"
+  }
+}

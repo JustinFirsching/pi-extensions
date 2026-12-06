@@ -9,7 +9,8 @@
   ],
   "pi": {
     "extensions": [
-      "./packages/pi-stash/src/index.ts"
+      "./packages/pi-stash/src/index.ts",
+      "./packages/pi-queue-manager/src/index.ts"
     ]
   }
 }
